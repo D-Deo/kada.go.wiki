@@ -14,7 +14,7 @@
 ### 【Core】
 > _核心库，主要包含的是框架核心思想_
 
-* [Service](www.baidu.com)
+* [Service](https://github.com/D-Deo/kada-server-go/wiki/Service)
 
 ### 【Service】
 _扩展库，主要包含的是一些常用的服务_
