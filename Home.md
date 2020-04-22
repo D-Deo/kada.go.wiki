@@ -17,18 +17,18 @@
 * [Service](https://github.com/D-Deo/kada-server-go/wiki/Service)
 
 ### 【Service】
-_扩展库，主要包含的是一些常用的服务_
+> _扩展库，主要包含的是一些常用的服务_
 
 * Console
 * Redis
 * MongoDB
 
 ### 【Rpc】
-_RPC库，主要包含的是常用的RPC服务_
+> _RPC库，主要包含的是常用的RPC服务_
 
 * Thrift
 
 ### 【Utils】 
-_工具库，主要包含的是一些方便使用的工具类_
+> _工具库，主要包含的是一些方便使用的工具类_
 
 * Config
